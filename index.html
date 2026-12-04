@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Piece Bounty Rush | Crew</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #10131c;
+    color: white;
+}
+
+header {
+    background: #090c14;
+    padding: 22px;
+    text-align: center;
+    border-bottom: 2px solid #d6a52c;
+}
+
+header h1 {
+    color: #e9b83e;
+    font-size: 25px;
+}
+
+header p {
+    color: #aaa;
+    margin-top: 8px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    background: #171c29;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+}
+
+nav a:hover {
+    background: #c18c24;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 15px;
+    background: linear-gradient(135deg, #252b3a, #11131b);
+}
+
+.hero h2 {
+    color: #f3c34d;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 15px;
+}
+
+.section-title {
+    color: #e9b83e;
+    margin-bottom: 20px;
+    border-right: 4px solid #e9b83e;
+    padding-right: 12px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #1c2230;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #343c4e;
+}
+
+.card h3 {
+    color: #f0c34d;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #ccc;
+    line-height: 2;
+}
+
+form {
+    background: #1c2230;
+    padding: 22px;
+    border-radius: 12px;
+    max-width: 600px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input, select {
+    background: #30394a;
+    color: white;
+}
+
+button {
+    background: #d6a52c;
+    color: #111;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f3c34d;
+}
+
+.member {
+    background: #252d3d;
+    padding: 15px;
+    border-radius: 9px;
+    margin-bottom: 10px;
+}
+
+.member strong {
+    color: #f3c34d;
+}
+
+.chat-box {
+    background: #1c2230;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#messages {
+    height: 180px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #090c14;
+    color: #888;
+    margin-top: 30px;
+}
+
+@media(max-width:600px) {
+    .hero h2 {
+        font-size: 23px;
+    }
+    nav {
+        gap: 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>☠ ONE PIECE BOUNTY RUSH</h1>
+    <p>CREW MANAGEMENT SYSTEM</p>
+</header>
+
+<nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#members">الأعضاء</a>
+    <a href="#register">التسجيل</a>
+    <a href="#news">الأخبار</a>
+    <a href="#chat">الشات</a>
+    <a href="#admin">الإدارة</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>WELCOME TO OUR CREW</h2>
+    <p>
+        مرحباً بك في منصة إدارة طاقم One Piece Bounty Rush.
+        <br>
+        اجمع بياناتك، تابع تقدمك، ونافس أعضاء الطاقم.
+    </p>
+</section>
+
+<main class="container">
+
+<section id="register">
+    <h2 class="section-title">تسجيل عضو جديد</h2>
+
+    <form id="registerForm">
+        <input id="name" placeholder="الاسم الشخصي" required>
+        <input id="password" type="password" placeholder="كلمة المرور" required>
+        <input id="gameName" placeholder="اسمك داخل اللعبة" required>
+        <input id="gameId" placeholder="Game ID" required>
+        <input id="level" type="number" placeholder="مستوى الحساب" required>
+        <input id="hyper" placeholder="Hyper Rank الحالي">
+        <input id="goal" placeholder="هدف الهايبر القادم">
+        <input id="characters" placeholder="الشخصيات الرئيسية">
+        <input id="support" placeholder="Support %">
+
+        <button type="submit">إنشاء الحساب</button>
+    </form>
+</section>
+
+<section class="container" id="members">
+    <h2 class="section-title">أعضاء الطاقم</h2>
+    <div id="memberList" class="cards"></div>
+</section>
+
+<section id="news">
+    <h2 class="section-title">أخبار الطاقم والفعاليات</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>أخبار الطاقم</h3>
+            <p>هنا تظهر آخر أخبار وإعلانات الطاقم.</p>
+        </div>
+
+        <div class="card">
+            <h3>التحديات</h3>
+            <p>هنا تظهر التحديات والمنافسات الداخلية.</p>
+        </div>
+
+        <div class="card">
+            <h3>الفعاليات</h3>
+            <p>هنا تظهر مواعيد الفعاليات القادمة.</p>
+        </div>
+    </div>
+</section>
+
+<section id="chat" style="margin-top:35px">
+    <h2 class="section-title">الشات الجماعي</h2>
+
+    <div class="chat-box">
+        <div id="messages">
+            <p>مرحباً بأعضاء الطاقم ☠</p>
+        </div>
+
+        <input id="chatInput" placeholder="اكتب رسالتك هنا...">
+        <button onclick="sendMessage()">إرسال</button>
+    </div>
+</section>
+
+<section id="admin" style="margin-top:35px">
+    <h2 class="section-title">لوحة تحكم الإدارة</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>إدارة الأعضاء</h3>
+            <p>قبول ورفض طلبات الانضمام.</p>
+        </div>
+
+        <div class="card">
+            <h3>إدارة الرتب</h3>
+            <p>قائد - نائب - عضو.</p>
+        </div>
+
+        <div class="card">
+            <h3>إدارة الأخبار</h3>
+            <p>إضافة الإعلانات والفعاليات.</p>
+        </div>
+
+        <div class="card">
+            <h3>إدارة الحسابات</h3>
+            <p>تعديل بيانات الأعضاء وحظر الحسابات.</p>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>ONE PIECE BOUNTY RUSH CREW</p>
+    <p>© 2026 - جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+const form = document.getElementById("registerForm");
+const memberList = document.getElementById("memberList");
+
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const member = {
+        name: document.getElementById("name").value,
+        gameName: document.getElementById("gameName").value,
+        gameId: document.getElementById("gameId").value,
+        level: document.getElementById("level").value,
+        hyper: document.getElementById("hyper").value,
+        goal: document.getElementById("goal").value,
+        characters: document.getElementById("characters").value,
+        support: document.getElementById("support").value
+    };
+
+    const card = document.createElement("div");
+    card.className = "member";
+
+    const title = document.createElement("strong");
+    title.textContent = member.gameName;
+
+    const details = document.createElement("p");
+    details.textContent =
+        "ID: " + member.gameId +
+        " | Level: " + member.level +
+        " | Hyper: " + member.hyper +
+        " | الهدف: " + member.goal +
+        " | الشخصيات: " + member.characters +
+        " | Support: " + member.support;
+
+    card.append(title, details);
+    memberList.appendChild(card);
+
+    form.reset();
+    alert("تم عرض العضو في النموذج بنجاح");
+});
+
+function sendMessage() {
+    const input = document.getElementById("chatInput");
+    const messages = document.getElementById("messages");
+
+    if(input.value.trim() !== "") {
+        const message = document.createElement("p");
+        message.textContent = "عضو: " + input.value;
+        messages.appendChild(message);
+        input.value = "";
+        messages.scrollTop = messages.scrollHeight;
+    }
+}
+</script>
+
+</body>
+</html>
