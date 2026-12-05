@@ -293,3 +293,224 @@ renderMembers();
 </script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JABER BORUTO CREW | One Piece Bounty Rush</title>
+<style>
+:root{--bg:#090d14;--sf:#121a28;--sf2:#1a2538;--tx:#f1ead8;--mu:#8d98ad;--gold:#e8b84a;--red:#d8473f;--ln:#27344d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f1e4;--sf:#fffaf0;--sf2:#efe5cc;--tx:#1b1a16;--mu:#6b6455;--gold:#a8741a;--red:#b5302a;--ln:#d9cba6}}
+:root[data-theme="dark"]{--bg:#090d14}
+*{box-sizing:border-box}html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Tajawal,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:4px;overflow-x:auto;background:var(--sf);border-bottom:1px solid var(--ln);padding:8px 10px}
+nav a{color:var(--tx);text-decoration:none;padding:6px 12px;border-radius:8px;white-space:nowrap;font-size:14px}
+nav a.on{background:var(--gold);color:#111;font-weight:700}
+header{text-align:center;padding:28px 16px 8px}
+h1{font-size:clamp(26px,7vw,44px);margin:0;color:var(--gold);letter-spacing:1px}
+h2{color:var(--gold);margin:0 0 12px;font-size:21px}
+p.mu{color:var(--mu);margin:4px 0}
+main{max-width:980px;margin:auto;padding:12px 14px 40px}
+section{display:none;background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:16px;margin-top:12px}
+section.on{display:block}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.stats div{flex:1;min-width:120px;background:var(--sf2);border-radius:10px;padding:10px;text-align:center}
+.stats b{display:block;font-size:26px;color:var(--gold)}
+.wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px;border-bottom:1px solid var(--ln);text-align:right;white-space:nowrap}
+th{color:var(--gold)}
+input,select,textarea,button{font:inherit;color:var(--tx);background:var(--sf2);border:1px solid var(--ln);border-radius:8px;padding:8px 10px;max-width:100%}
+button{cursor:pointer;background:var(--gold);color:#111;font-weight:700;border:0}
+button.sec{background:var(--sf2);color:var(--tx);border:1px solid var(--ln)}
+button.bad{background:var(--red);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+label{display:flex;flex-direction:column;font-size:13px;color:var(--mu);gap:3px}
+.full{grid-column:1/-1}
+.badge{display:inline-block;padding:1px 9px;border-radius:99px;font-weight:800;color:#111}
+.t-SS{background:linear-gradient(90deg,#ff5a4f,#ffb347)}.t-Sp{background:#e8b84a}.t-S{background:#9fb4d1}
+.card{background:var(--sf2);border-radius:10px;padding:10px;margin:8px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+#chat{height:340px;overflow-y:auto;background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:10px}
+.msg{margin:6px 0;max-width:85%;background:var(--sf2);border-radius:10px;padding:6px 10px}
+.msg.me{margin-right:0;margin-left:auto;background:#2b3a1f}
+.msg small{color:var(--mu);display:block}
+.msg .st{font-size:54px;line-height:1.1}
+.msg .own{color:var(--gold)}
+.sys{text-align:center;color:var(--gold);font-size:13px;margin:8px 0}
+.stk{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px;margin:8px 0}
+.stk button{background:var(--sf2);font-size:28px;padding:4px;line-height:1.2;border:1px solid var(--ln)}
+.stk button span{display:block;font-size:10px;color:var(--mu);font-weight:400}
+.row{display:flex;gap:8px;margin-top:8px}.row input{flex:1}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabs button.on{background:var(--gold);color:#111}.tabs button:not(.on){background:var(--sf2);color:var(--tx)}
+.pane{display:none}.pane.on{display:block}
+.pic{max-width:100%;max-height:260px;border-radius:8px;display:block;margin-top:6px}.t-A{background:#6f7f99;color:#fff}.evc{display:block}.chs{display:flex;flex-wrap:wrap;gap:8px}.chc{width:120px;text-align:center}.chc .pic{max-height:90px;margin:0 auto 4px}.tg{font-size:12px;background:var(--bg);border:1px solid var(--ln);border-radius:99px;padding:0 8px;color:var(--gold)}
+.t-SSS{background:linear-gradient(90deg,#b44cff,#ff4f8b,#ffb347);color:#fff}.t-SSp{background:linear-gradient(90deg,#ff4f8b,#ff9a4f)}.msg .st svg{width:84px;height:84px}.stk button svg{width:40px;height:40px}.pod{flex:1;min-width:130px;background:var(--sf2);border-radius:10px;padding:10px;text-align:center}.pod b{display:block;font-size:22px;color:var(--gold)}
+#gate{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:16px}#gate.off{display:none}.gbox{max-width:380px;width:100%;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:22px;text-align:center}.gbox form{text-align:right;grid-template-columns:1fr}
+.toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--gold);color:#111;padding:8px 16px;border-radius:99px;font-weight:700;display:none;z-index:9}
+</style>
+</head>
+<body>
+<div id="gate"><div class="gbox"><h1 style="font-size:30px">☠ JABER BORUTO</h1><h2 style="margin-top:6px">تسجيل الدخول</h2>
+<p class="mu" id="gmsg">جاري التحقق من حسابك...</p>
+<form id="gf" style="display:none"><label>اسمك في الطاقم<input name="n" required maxlength="20" autocomplete="off"></label><label>Game ID<input name="g" required maxlength="30" autocomplete="off"></label><button>دخول</button></form>
+<p class="mu" style="font-size:12px">يرتبط دخولك بحسابك. تسجل مرة وحدة وتدخل تلقائيًا بعدها.</p></div></div>
+<nav id="nav">
+<a href="#home">الرئيسية</a><a href="#members">الأعضاء</a><a href="#chat-s">الشات</a><a href="#join">طلب الانضمام</a><a href="#news">الأخبار</a><a href="#events">الفعاليات</a><a href="#chars">تصنيف الشخصيات</a><a href="#admin">إدارة الطاقم</a><a href="#home" id="out" style="margin-right:auto;color:var(--red)">خروج</a>
+</nav>
+<header><h1>☠ JABER BORUTO CREW ☠</h1><p class="mu">One Piece Bounty Rush · Crew Management</p></header>
+<main>
+
+<section id="home">
+<h2>مرحبًا بك في طاقمنا</h2>
+<p class="mu">منصة تنظيم أعضاء الطاقم: التصنيفات، السكور، الشات الجماعي، وطلبات الانضمام بموافقة القائد.</p>
+<div class="stats"><div><b id="sM">0</b>الأعضاء</div><div><b id="sF">25</b>خانات فارغة</div><div><b id="sR">0</b>طلبات معلقة</div><div><b id="sSS">0</b>أعضاء SS</div></div>
+</section>
+
+<section id="members">
+<h2>🏆 ترتيب وأعضاء الطاقم</h2>
+<div class="stats" id="top"></div>
+<div class="tabs" id="sortTabs">
+<button data-s="tier" class="on">حسب التصنيف والسكور</button><button data-s="level">المستوى</button><button data-s="hyper">الهايبر</button><button data-s="support">الدعم</button><button data-s="slot">ترتيب القائد 1–25</button></div>
+<div class="wrap"><table><thead><tr><th>#</th><th>العضو</th><th>In-Game ID</th><th>Level</th><th>Hyper</th><th>الهدف</th><th>Support</th><th>الشخصيات</th><th>التصنيف</th><th>السكور</th><th>الرتبة</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="mu" id="emptyM">لا يوجد أعضاء بعد. يضيفهم القائد من إدارة الطاقم.</p>
+</section>
+
+<section id="chat-s">
+<h2>💬 شات الطاقم</h2>
+<div id="chat" aria-live="polite"></div>
+<div class="stk" id="stk"></div>
+<div class="row"><input id="nick" placeholder="اسمك" maxlength="20"><input id="txt" placeholder="اكتب رسالة..." maxlength="300"><button id="send">إرسال</button></div>
+<p class="mu" id="mode">الشات هنا محلي على جهازك حاليًا.</p>
+</section>
+
+<section id="join">
+<h2>📨 طلب الانضمام إلى الطاقم</h2>
+<p class="mu">إرسال الطلب لا يعني القبول. القائد يراجع الطلب ويوافق عليه يدويًا.</p>
+<form id="jf">
+<label>اسمك الشخصي<input name="name" required></label>
+<label>اسمك داخل اللعبة<input name="ign" required></label>
+<label>Game ID<input name="gid" required></label>
+<label>مستوى الحساب<input name="level" type="number" min="1" required></label>
+<label>Hyper Rank الحالي<input name="hyper" type="number" min="0"></label>
+<label>هدف الهايبر القادم<input name="target"></label>
+<label>قوة الدعم %<input name="support" type="number" min="0" max="100"></label>
+<label>الشخصيات الرئيسية<input name="mains"></label>
+<label class="full">معلومات إضافية<textarea name="note" rows="2"></textarea></label>
+<button class="full">إرسال طلب الانضمام</button>
+</form>
+</section>
+
+<section id="news">
+<h2>📰 أخبار الطاقم</h2>
+<div id="newsList"></div>
+</section>
+
+<section id="events"><h2>🎉 الفعاليات</h2><div id="evList"></div></section>
+<section id="chars"><h2>⭐ تصنيف الشخصيات</h2><div id="chList"></div></section>
+<section id="admin">
+<h2>👑 إدارة الطاقم (القائد)</h2>
+<div id="lock">
+<p class="mu" id="lockTxt">أول رمز تدخله يصبح رمز القائد (قفل محلي فقط).</p>
+<div class="row" id="pwRow"><input id="pw" type="password" placeholder="رمز القائد"><button id="unlock">دخول</button></div>
+</div>
+<div id="panel" style="display:none">
+<div class="tabs" id="aTabs"><button data-p="p1" class="on">الطلبات</button><button data-p="p2">ترتيب الطاقم</button><button data-p="p3">تعديل خانة</button><button data-p="p4">أخبار ونسخ احتياطي</button><button data-p="p5">فعالية جديدة</button><button data-p="p6">شخصية جديدة</button><button data-p="p7">ملصقاتي</button></div>
+
+<div class="pane on" id="p1"><div id="reqList"></div></div>
+
+<div class="pane" id="p2">
+<p class="mu">رتّب الأعضاء بنفسك: حرّك الخانات، وحدد التصنيف والسكور.</p>
+<div id="arr"></div>
+</div>
+
+<div class="pane" id="p3">
+<form id="ef">
+<label>رقم الخانة<input name="slot" type="number" min="1" max="25" required></label>
+<label>اسم العضو<input name="name" required></label>
+<label>In-Game ID<input name="gid"></label>
+<label>المستوى<input name="level" type="number"></label>
+<label>Hyper<input name="hyper" type="number"></label>
+<label>الهدف القادم<input name="target"></label>
+<label>Support %<input name="support" type="number" max="100"></label>
+<label>الشخصيات<input name="mains"></label>
+<label>التصنيف<select name="tier"><option>SSS</option><option>SS+</option><option>SS</option><option>S+</option><option selected>S</option></select></label>
+<label>السكور (0–100)<input name="score" type="number" min="0" max="100" value="0"></label>
+<label>الرتبة<select name="role"><option>عضو</option><option>نائب</option><option>قائد</option></select></label>
+<button class="full">حفظ الخانة</button>
+<button type="button" id="clr" class="bad full">إفراغ الخانة</button>
+</form>
+</div>
+
+<div class="pane" id="p5"><form id="evf"><label>اسم الفعالية<input name="t" required></label><label>التاريخ<input name="d" type="date"></label>
+<label>النوع<select name="k"><option>فعالية لعبة</option><option>فعالية الطاقم</option><option>مسابقة</option><option>حدث خاص</option></select></label>
+<label class="full">الوصف<textarea name="b" rows="2"></textarea></label><label class="full">صورة (اختياري)<input type="file" name="img" accept="image/*"></label><button class="full">نشر الفعالية</button></form></div>
+<div class="pane" id="p6"><form id="chf"><label>اسم الشخصية<input name="n" required></label><label>التصنيف<select name="t"><option>SSS</option><option>SS+</option><option>SS</option><option>S+</option><option>S</option><option>A</option></select></label>
+<label class="full">ملاحظة (اختياري)<input name="b" maxlength="80"></label><label class="full">صورة (اختياري)<input type="file" name="img" accept="image/*"></label><button class="full">إضافة الشخصية</button></form></div>
+<div class="pane" id="p7"><p class="mu">ارفع ملصقاتك الخاصة (صور من اختيارك) وتظهر لكل الأعضاء في الشات.</p><form id="skf"><label>اسم الملصق<input name="n" required maxlength="16"></label><label>الصورة<input type="file" name="img" accept="image/*" required></label><button class="full">إضافة الملصق</button></form><div id="skl"></div></div>
+<div class="pane" id="p4">
+<form id="nf"><label class="full">عنوان الخبر<input name="t" required></label><label class="full">النص<textarea name="b" rows="2"></textarea></label><label class="full">صورة حدث (اختياري)<input type="file" name="img" accept="image/*"></label><button class="full">نشر الخبر</button></form>
+<div class="row"><button class="sec" id="exp">نسخ البيانات</button><button class="sec" id="imp">استيراد</button></div>
+<textarea id="bk" rows="4" style="width:100%;margin-top:8px" placeholder="الصق نسخة احتياطية هنا"></textarea>
+<p class="mu">البيانات تُحفظ في متصفحك فقط، فاحتفظ بنسخة احتياطية.</p>
+</div>
+</div>
+</section>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='jaber-crew-v3';
+let S={sk:[],ev:[],ch:[],m:Array(25).fill(null),req:[],chat:[],news:[],pass:'',me:''};
+try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+let assets=null,db=null,user=null,admin=false,sort='tier',uid='';
+const lsave=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const TR={'SSS':5,'SS+':4,'SS':3,'S+':2,'S':1},TC={'SSS':'t-SSS','SS+':'t-SSp','SS':'t-SS','S+':'t-Sp','S':'t-S','A':'t-A'};
+const STK=[['☠️','جولي'],['🏴‍☠️','راية'],['💰','بونتي'],['👑','ملك'],['⚓','مرساة'],['🧭','بوصلة'],['🍖','وليمة'],['🗡️','سيف'],['🔥','نار'],['🌊','موج'],['💎','جوهرة'],['🚢','سفينة'],['🦜','ببغاء'],['🎩','قبعة'],['⚡','قوة'],['🏆','بطل'],['😎','ثقة'],['😂','ضحك'],['🤝','تحالف'],['💪','هايبر']];
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',2400)}
+const fail=()=>toast('تعذر الحفظ، تحقق من الصلاحيات');
+
+/* shared crew state (members + news), written by admin only */
+function saveCrew(){lsave();if(db)db.collection('crew').doc('state').set({m:JSON.stringify(S.m),news:JSON.stringify(S.news),ev:JSON.stringify(S.ev),ch:JSON.stringify(S.ch),sk:JSON.stringify(S.sk)}).catch(fail)}
+
+function route(){const h=(location.hash||'#home').slice(1);const id=$('#'+h)&&$('#'+h).tagName==='SECTION'?h:'home';
+$$('section').forEach(s=>s.classList.toggle('on',s.id===id));$$('#nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id));
+if(id==='chat-s'){const c=$('#chat');c.scrollTop=c.scrollHeight}}
+addEventListener('hashchange',route);
+
+function renderMembers(){
+let a=S.m.map((x,i)=>x&&{...x,slot:i+1}).filter(Boolean);
+const k={tier:(p,q)=>(TR[q.tier]-TR[p.tier])||(q.score-p.score),level:(p,q)=>q.level-p.level,hyper:(p,q)=>q.hyper-p.hyper,support:(p,q)=>q.support-p.support,slot:(p,q)=>p.slot-q.slot}[sort];
+a.sort(k);
+$('#tb').innerHTML=a.map((m,i)=>`<tr><td>${sort==='slot'?m.slot:i+1}</td><td>${esc(m.name)}</td><td>${esc(m.gid)}</td><td>${esc(m.level)}</td><td>${esc(m.hyper)}</td><td>${esc(m.target)}</td><td>${esc(m.support)}%</td><td>${esc(m.mains)}</td><td><span class="badge ${TC[m.tier]}">${esc(m.tier)}</span></td><td><b>${esc(m.score)}</b></td><td>${esc(m.role)}</td></tr>`).join('');
+$('#emptyM').style.display=a.length?'none':'block';
+const tp=a.filter(x=>x.score>0).sort((p,q)=>q.score-p.score).slice(0,3);
+$('#top').innerHTML=tp.length?tp.map((m,i)=>`<div class="pod">${['🥇','🥈','🥉'][i]}<b>${esc(m.score)}</b>${esc(m.name)} <span class="badge ${TC[m.tier]}">${esc(m.tier)}</span></div>`).join(''):'<p class="mu">أعلى السكورات تظهر هنا بعد ما تحدد سكور الأعضاء.</p>';
+$('#sM').textContent=a.length;$('#sF').textContent=25-a.length;$('#sR').textContent=admin||!db?S.req.length:'—';$('#sSS').textContent=a.filter(x=>TR[x.tier]>=3).length}
+$('#sortTabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;sort=b.dataset.s;$$('#sortTabs button').forEach(x=>x.classList.toggle('on',x===b));renderMembers()};
+
+/* chat (global when db is available) */
+const F=(x,y)=>`<circle cx="${x-6}" cy="${y}" r="2.2" fill="#222"/><circle cx="${x+6}" cy="${y}" r="2.2" fill="#222"/><circle cx="${x-10}" cy="${y+4}" r="2.5" fill="#ff8fa3" opacity=".7"/><circle cx="${x+10}" cy="${y+4}" r="2.5" fill="#ff8fa3" opacity=".7"/><path d="M${x-3} ${y+3}q3 3 6 0" stroke="#222" stroke-width="1.6" fill="none" stroke-linecap="round"/>`;
+const W=b=>`<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">${b}</svg>`;
+const SVN={
+cap:['القائد',W('<circle cx="32" cy="40" r="18" fill="#ffd9b3"/><ellipse cx="32" cy="26" rx="26" ry="6" fill="#1d2433"/><path d="M18 26q0-18 14-18t14 18z" fill="#1d2433"/><path d="M18 23h28" stroke="#ffd34d" stroke-width="3"/>'+F(32,42))],
+hero:['مقاتل',W('<circle cx="32" cy="36" r="19" fill="#ffd9b3"/><path d="M13 32q2-22 19-22t19 22q-8-10-19-10t-19 10z" fill="#222"/><path d="M14 30h36" stroke="#d8473f" stroke-width="4"/>'+F(32,40))],
+navi:['ملاحة',W('<circle cx="32" cy="36" r="19" fill="#ffd9b3"/><path d="M12 38q-2-28 20-28t20 28q-4-14-20-14T12 38z" fill="#2ec4b6"/><path d="M12 38v14M52 38v14" stroke="#2ec4b6" stroke-width="5" stroke-linecap="round"/>'+F(32,40))],
+blade:['سياف',W('<circle cx="32" cy="38" r="19" fill="#ffd9b3"/><path d="M13 36q0-26 19-26t19 26q-6-14-19-12T13 36z" fill="#e8ecf5"/><path d="M16 56q16 8 32 0" stroke="#3a7bd5" stroke-width="6" fill="none" stroke-linecap="round"/>'+F(32,42))],
+ship:['سفينة',W('<path d="M8 42h48l-8 14H16z" fill="#a8693a"/><path d="M30 8v34" stroke="#6b4423" stroke-width="3"/><path d="M33 10q20 8 16 28H33z" fill="#fff" stroke="#ccc"/>'+F(41,26))],
+chest:['كنز',W('<rect x="10" y="28" width="44" height="26" rx="5" fill="#b8742f"/><path d="M10 32q22-22 44 0z" fill="#d89a4a"/><rect x="28" y="32" width="8" height="8" rx="2" fill="#ffd34d"/>'+F(32,46))],
+kid:['قرصان صغير',W('<circle cx="32" cy="36" r="20" fill="#ffd9b3"/><path d="M12 30q20-22 40 0q-20-8-40 0z" fill="#d8473f"/><circle cx="24" cy="24" r="2" fill="#fff"/><circle cx="34" cy="21" r="2" fill="#fff"/><circle cx="42" cy="26" r="2" fill="#fff"/>'+F(32,40))],
+meat:['وليمة',W('<rect x="6" y="42" width="24" height="7" rx="3" transform="rotate(-35 18 46)" fill="#f4ecd8"/><ellipse cx="38" cy="28" rx="18" ry="15" fill="#c8662e"/>'+F(38,28))],
+anchor:['مرساة',W('<circle cx="32" cy="10" r="5" fill="none" stroke="#3a7bd5" stroke-width="3"/><path d="M32 15v38M18 24h28M10 40q4 14 22 14t22-14" stroke="#3a7bd5" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="32" cy="36" r="10" fill="#fff" stroke="#3a7bd5" stroke-width="2"/>'+F(32,36))],
+fruit:['فاكهة',W('<path d="M32 16q4-8 12-6" stroke="#3a9d6b" stroke-width="3" fill="none"/><circle cx="32" cy="38" r="20" fill="#9b5de5"/><path d="M26 28a5 5 0 1 1 5 5" stroke="#e0c6ff" stroke-width="2.5" fill="none"/>'+F(32,44))],
+compass:['بوصلة',W('<circle cx="32" cy="34" r="22" fill="#ffe8a3" stroke="#b8742f" stroke-width="4"/><path d="M32 14l4 9h-8z" fill="#d8473f"/>'+F(32,38))],
+flag:['راية',W('<path d="M10 6v54" stroke="#6b4423" stroke-width="3"/><path d="M10 8h44v32H10z" fill="#1d2433"/><circle cx="32" cy="22" r="9" fill="#fff"/><path d="M20 38l24-8M44 38l-24-8" stroke="#fff" stroke-width="3" stroke-linecap="round"/>'+F(32,22))],
+coin:['بيري',W('<circle cx="32" cy="32" r="22" fill="#ffd34d" stroke="#d99a00" stroke-width="3"/>'+F(32,34))],
+parrot:['ببغاء',W('<ellipse cx="32" cy="36" rx="18" ry="22" fill="#3fbf6f"/><path d="M28 34l4 8 4-8z" fill="#ffb347"/>'+F(32,28))]};
+const stk=k=>k.startsWith('img:')?(safe(k.slice(4))?`<img src="${esc(safe(k.slice(4)))}" alt="" style="width:90px;height:90px;object-fit:contain">`:''):SVN[k.replace('svg:','')]&&k.startsWith('svg:')?SVN[k.slice(4)][1]:esc(k);
+function renderStk(){$('#stk').innerHTML=Object.entries(SVN).map(([k,v])=>`<button type="button" data-e="svg:${k}" title="${v[0]}">${v[1]}<span>${v[0]}</span></button>`).join('')+STK.map(s=>`<button type="button" data-e="${s[0]}" title="${s[1]}">${s[0]}<span>${s[1]}</span></button>`).join('')+S.sk.filter(s=>safe(s.img)).map(s=>`<button type="button" data-e="img:${esc(safe(s.img))}" title="${esc(s.n)}"><img src="${esc(safe(s.img))}" alt="" style="width:40px;height:40px;object-fit:co
