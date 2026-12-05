@@ -1,185 +1,51 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>One Piece Bounty Rush | Crew</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JABER BORUTO | ONE PIECE CREW</title>
 
 <style>
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-body {
-    font-family: Tahoma, Arial, sans-serif;
-    background: #10131c;
-    color: white;
-}
-
-header {
-    background: #090c14;
-    padding: 22px;
-    text-align: center;
-    border-bottom: 2px solid #d6a52c;
-}
-
-header h1 {
-    color: #e9b83e;
-    font-size: 25px;
-}
-
-header p {
-    color: #aaa;
-    margin-top: 8px;
-}
-
-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    padding: 15px;
-    background: #171c29;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    padding: 10px 15px;
-    border-radius: 7px;
-}
-
-nav a:hover {
-    background: #c18c24;
-}
-
-.hero {
-    text-align: center;
-    padding: 65px 15px;
-    background: linear-gradient(135deg, #252b3a, #11131b);
-}
-
-.hero h2 {
-    color: #f3c34d;
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
-.hero p {
-    color: #ccc;
-    line-height: 1.8;
-}
-
-.container {
-    max-width: 1100px;
-    margin: auto;
-    padding: 25px 15px;
-}
-
-.section-title {
-    color: #e9b83e;
-    margin-bottom: 20px;
-    border-right: 4px solid #e9b83e;
-    padding-right: 12px;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
-}
-
-.card {
-    background: #1c2230;
-    padding: 20px;
-    border-radius: 12px;
-    border: 1px solid #343c4e;
-}
-
-.card h3 {
-    color: #f0c34d;
-    margin-bottom: 12px;
-}
-
-.card p {
-    color: #ccc;
-    line-height: 2;
-}
-
-form {
-    background: #1c2230;
-    padding: 22px;
-    border-radius: 12px;
-    max-width: 600px;
-}
-
-input, select, button {
-    width: 100%;
-    padding: 13px;
-    margin: 8px 0;
-    border: none;
-    border-radius: 7px;
-    font-size: 15px;
-}
-
-input, select {
-    background: #30394a;
-    color: white;
-}
-
-button {
-    background: #d6a52c;
-    color: #111;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-button:hover {
-    background: #f3c34d;
-}
-
-.member {
-    background: #252d3d;
-    padding: 15px;
-    border-radius: 9px;
-    margin-bottom: 10px;
-}
-
-.member strong {
-    color: #f3c34d;
-}
-
-.chat-box {
-    background: #1c2230;
-    padding: 15px;
-    border-radius: 10px;
-}
-
-#messages {
-    height: 180px;
-    overflow-y: auto;
-    margin-bottom: 10px;
-    color: #ddd;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    background: #090c14;
-    color: #888;
-    margin-top: 30px;
-}
-
-@media(max-width:600px) {
-    .hero h2 {
-        font-size: 23px;
-    }
-    nav {
-        gap: 5px;
-    }
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090d12;color:#eee;font-family:Tahoma,Arial,sans-serif}
+header{background:#101820;padding:18px;text-align:center;border-bottom:2px solid #d9a52e}
+header h1{color:#e9b83e;font-size:25px}
+header p{color:#aaa;margin-top:8px}
+nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;background:#151c25;padding:13px}
+nav a{color:#eee;text-decoration:none;padding:10px;border-radius:7px;font-size:13px}
+nav a:hover{background:#b78625}
+.hero{min-height:310px;text-align:center;padding:65px 15px;background:linear-gradient(#0009,#000c),url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1200') center/cover}
+.hero h2{font-size:36px;color:#f1bd46;margin:15px}
+.hero p{line-height:2}
+.btn{display:inline-block;background:#dba92e;color:#111;padding:12px 22px;border:0;border-radius:6px;font-weight:bold;cursor:pointer;margin-top:15px}
+.container{max-width:1100px;margin:auto;padding:25px 15px}
+.title{color:#eabb43;border-right:4px solid #eabb43;padding-right:12px;margin-bottom:20px}
+.stats,.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px}
+.card,.stat{background:#171f29;border:1px solid #333d49;border-radius:10px;padding:17px}
+.stat{text-align:center}
+.stat strong{display:block;color:#eabb43;font-size:23px;margin-bottom:8px}
+.card h3{color:#eabb43;margin-bottom:12px}
+.card p{color:#bbb;line-height:2;font-size:13px}
+.section{margin-top:35px}
+.member{text-align:center;background:#171f29;border:1px solid #39404b;border-radius:10px;padding:12px}
+.member img{width:100%;height:145px;object-fit:cover;border-radius:8px;background:#252d38}
+.member h3{color:#eabb43;margin:10px}
+.member p{font-size:12px;color:#bbb;line-height:1.8}
+table{width:100%;border-collapse:collapse;background:#171f29;border-radius:9px;overflow:hidden}
+th,td{padding:13px;text-align:center;border-bottom:1px solid #333;font-size:13px}
+th{color:#eabb43;background:#202936}
+.profile{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.profile img{width:150px;height:150px;object-fit:cover;border-radius:12px}
+input,textarea,select{width:100%;padding:12px;margin:7px 0;background:#222c38;border:1px solid #3b4655;border-radius:6px;color:white}
+.chat{height:220px;overflow:auto;background:#111923;padding:12px;border-radius:8px;line-height:2}
+.news{border-right:3px solid #dca62d;padding:12px;margin:12px 0;background:#1a222d}
+footer{text-align:center;background:#101820;padding:25px;color:#aaa;margin-top:35px}
+.small{font-size:11px;color:#999}
+button{cursor:pointer}
+@media(max-width:600px){
+.hero h2{font-size:25px}
+th,td{padding:8px;font-size:11px}
+.profile img{width:100px;height:100px}
 }
 </style>
 </head>
@@ -187,171 +53,232 @@ footer {
 <body>
 
 <header>
-    <h1>☠ ONE PIECE BOUNTY RUSH</h1>
-    <p>CREW MANAGEMENT SYSTEM</p>
+<h1>☠ JABER BORUTO ☠</h1>
+<p>ONE PIECE BOUNTY RUSH CREW</p>
 </header>
 
 <nav>
-    <a href="#home">الرئيسية</a>
-    <a href="#members">الأعضاء</a>
-    <a href="#register">التسجيل</a>
-    <a href="#news">الأخبار</a>
-    <a href="#chat">الشات</a>
-    <a href="#admin">الإدارة</a>
+<a href="#home">الرئيسية</a>
+<a href="#ranking">ترتيب الأعضاء</a>
+<a href="#members">الأعضاء</a>
+<a href="#profile">ملفي الشخصي</a>
+<a href="#news">الأخبار</a>
+<a href="#chat">الشات</a>
+<a href="#admin">الإدارة</a>
 </nav>
 
 <section class="hero" id="home">
-    <h2>WELCOME TO OUR CREW</h2>
-    <p>
-        مرحباً بك في منصة إدارة طاقم One Piece Bounty Rush.
-        <br>
-        اجمع بياناتك، تابع تقدمك، ونافس أعضاء الطاقم.
-    </p>
+<h2>WELCOME TO OUR CREW</h2>
+<p>نحن لسنا مجرد طاقم، نحن عائلة واحدة.</p>
+<p>ONE PIECE BOUNTY RUSH</p>
+<button class="btn" onclick="document.getElementById('register').scrollIntoView()">انضم إلى الطاقم</button>
 </section>
 
 <main class="container">
 
-<section id="register">
-    <h2 class="section-title">تسجيل عضو جديد</h2>
-
-    <form id="registerForm">
-        <input id="name" placeholder="الاسم الشخصي" required>
-        <input id="password" type="password" placeholder="كلمة المرور" required>
-        <input id="gameName" placeholder="اسمك داخل اللعبة" required>
-        <input id="gameId" placeholder="Game ID" required>
-        <input id="level" type="number" placeholder="مستوى الحساب" required>
-        <input id="hyper" placeholder="Hyper Rank الحالي">
-        <input id="goal" placeholder="هدف الهايبر القادم">
-        <input id="characters" placeholder="الشخصيات الرئيسية">
-        <input id="support" placeholder="Support %">
-
-        <button type="submit">إنشاء الحساب</button>
-    </form>
+<section class="stats">
+<div class="stat"><strong id="total">5</strong>إجمالي الأعضاء</div>
+<div class="stat"><strong>25</strong>الهدف القادم</div>
+<div class="stat"><strong>1</strong>ترتيب الطاقم</div>
+<div class="stat"><strong>85.2B</strong>إجمالي القوة</div>
 </section>
 
-<section class="container" id="members">
-    <h2 class="section-title">أعضاء الطاقم</h2>
-    <div id="memberList" class="cards"></div>
+<section class="section" id="ranking">
+<h2 class="title">🏆 لوحة ترتيب الأعضاء</h2>
+<div style="overflow-x:auto">
+<table>
+<thead>
+<tr>
+<th>الترتيب</th>
+<th>الاسم</th>
+<th>المستوى</th>
+<th>الهايبر</th>
+<th>الدعم</th>
+</tr>
+</thead>
+<tbody id="rankingList">
+<tr><td>1</td><td>ZORO</td><td>100</td><td>100</td><td>210%</td></tr>
+<tr><td>2</td><td>LUFFY</td><td>100</td><td>100</td><td>205%</td></tr>
+<tr><td>3</td><td>SANJI</td><td>98</td><td>98</td><td>200%</td></tr>
+<tr><td>4</td><td>SHANKS</td><td>95</td><td>95</td><td>195%</td></tr>
+<tr><td>5</td><td>ACE</td><td>93</td><td>93</td><td>190%</td></tr>
+</tbody>
+</table>
+</div>
 </section>
 
-<section id="news">
-    <h2 class="section-title">أخبار الطاقم والفعاليات</h2>
+<section class="section" id="members">
+<h2 class="title">☠ أعضاء الطاقم</h2>
+<div class="cards" id="memberCards">
 
-    <div class="cards">
-        <div class="card">
-            <h3>أخبار الطاقم</h3>
-            <p>هنا تظهر آخر أخبار وإعلانات الطاقم.</p>
-        </div>
+<div class="member">
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Zoro" alt="Zoro">
+<h3>ZORO</h3><p>Hyper 100</p><p>Support 210%</p>
+</div>
 
-        <div class="card">
-            <h3>التحديات</h3>
-            <p>هنا تظهر التحديات والمنافسات الداخلية.</p>
-        </div>
+<div class="member">
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Luffy" alt="Luffy">
+<h3>LUFFY</h3><p>Hyper 100</p><p>Support 205%</p>
+</div>
 
-        <div class="card">
-            <h3>الفعاليات</h3>
-            <p>هنا تظهر مواعيد الفعاليات القادمة.</p>
-        </div>
-    </div>
+<div class="member">
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Sanji" alt="Sanji">
+<h3>SANJI</h3><p>Hyper 98</p><p>Support 200%</p>
+</div>
+
+<div class="member">
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Shanks" alt="Shanks">
+<h3>SHANKS</h3><p>Hyper 95</p><p>Support 195%</p>
+</div>
+
+<div class="member">
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Ace" alt="Ace">
+<h3>ACE</h3><p>Hyper 93</p><p>Support 190%</p>
+</div>
+
+<div class="member">
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Law" alt="Law">
+<h3>LAW</h3><p>Hyper 92</p><p>Support 190%</p>
+</div>
+
+<div class="member">
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Yamato" alt="Yamato">
+<h3>YAMATO</h3><p>Hyper 90</p><p>Support 188%</p>
+</div>
+
+<div class="member">
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Katakuri" alt="Katakuri">
+<h3>KATAKURI</h3><p>Hyper 89</p><p>Support 185%</p>
+</div>
+
+</div>
 </section>
 
-<section id="chat" style="margin-top:35px">
-    <h2 class="section-title">الشات الجماعي</h2>
-
-    <div class="chat-box">
-        <div id="messages">
-            <p>مرحباً بأعضاء الطاقم ☠</p>
-        </div>
-
-        <input id="chatInput" placeholder="اكتب رسالتك هنا...">
-        <button onclick="sendMessage()">إرسال</button>
-    </div>
+<section class="section" id="profile">
+<h2 class="title">👤 ملف العضو الشخصي</h2>
+<div class="card">
+<div class="profile">
+<img src="https://api.dicebear.com/9.x/adventurer/svg?seed=Zoro" alt="Member">
+<div>
+<h2>ZORO</h2>
+<p>الرتبة: عضو</p>
+<p>Level: 100</p>
+<p>Hyper Rank: 100</p>
+<p>Support: 210%</p>
+</div>
+</div>
+</div>
 </section>
 
-<section id="admin" style="margin-top:35px">
-    <h2 class="section-title">لوحة تحكم الإدارة</h2>
+<section class="section" id="news">
+<h2 class="title">📰 أخبار الطاقم والفعاليات</h2>
+<div class="news"><h3>إعلان الطاقم</h3><p>مرحباً بجميع أعضاء الطاقم، نتمنى لكم التوفيق.</p></div>
+<div class="news"><h3>التحديات القادمة</h3><p>استعدوا للمنافسات والتحديات الداخلية.</p></div>
+<div class="news"><h3>هدف الطاقم</h3><p>نسعى للوصول إلى أعلى المستويات والهايبر.</p></div>
+</section>
 
-    <div class="cards">
-        <div class="card">
-            <h3>إدارة الأعضاء</h3>
-            <p>قبول ورفض طلبات الانضمام.</p>
-        </div>
+<section class="section" id="chat">
+<h2 class="title">💬 شات الطاقم</h2>
+<div class="card">
+<div class="chat" id="messages">
+<p>☠ مرحباً بأعضاء الطاقم!</p>
+</div>
+<input id="chatName" placeholder="اسمك">
+<input id="chatText" placeholder="اكتب رسالتك...">
+<button class="btn" onclick="sendMessage()">إرسال الرسالة</button>
+<p class="small">هذه محادثة تجريبية محلية وليست شات مباشرًا بين الأعضاء.</p>
+</div>
+</section>
 
-        <div class="card">
-            <h3>إدارة الرتب</h3>
-            <p>قائد - نائب - عضو.</p>
-        </div>
+<section class="section" id="register">
+<h2 class="title">📝 طلب الانضمام إلى الطاقم</h2>
+<div class="card">
+<input id="personal" placeholder="اسمك الشخصي">
+<input id="game" placeholder="اسمك داخل اللعبة">
+<input id="gameid" placeholder="Game ID">
+<input id="level" type="number" placeholder="مستوى الحساب">
+<input id="hyper" type="number" placeholder="Hyper Rank الحالي">
+<input id="goal" placeholder="هدف الهايبر القادم">
+<input id="characters" placeholder="شخصياتك الرئيسية">
+<input id="support" placeholder="Support %">
+<button class="btn" onclick="registerMember()">إرسال طلب الانضمام</button>
+<p class="small">سيتم عرض الطلب في هذا النموذج فقط حتى يتم ربط الموقع بنظام الإدارة.</p>
+</div>
+</section>
 
-        <div class="card">
-            <h3>إدارة الأخبار</h3>
-            <p>إضافة الإعلانات والفعاليات.</p>
-        </div>
-
-        <div class="card">
-            <h3>إدارة الحسابات</h3>
-            <p>تعديل بيانات الأعضاء وحظر الحسابات.</p>
-        </div>
-    </div>
+<section class="section" id="admin">
+<h2 class="title">👑 لوحة تحكم الإدارة</h2>
+<div class="cards">
+<div class="card">
+<h3>إدارة الأعضاء</h3>
+<p>عرض طلبات الانضمام ومراجعتها.</p>
+</div>
+<div class="card">
+<h3>إدارة الرتب</h3>
+<p>قائد - نائب - عضو.</p>
+</div>
+<div class="card">
+<h3>إدارة الأخبار</h3>
+<p>تنظيم أخبار وفعاليات الطاقم.</p>
+</div>
+<div class="card">
+<h3>إدارة الحسابات</h3>
+<p>متابعة بيانات الأعضاء.</p>
+</div>
+</div>
 </section>
 
 </main>
 
 <footer>
-    <p>ONE PIECE BOUNTY RUSH CREW</p>
-    <p>© 2026 - جميع الحقوق محفوظة</p>
+<h3>☠ JABER BORUTO CREW ☠</h3>
+<p>ONE PIECE BOUNTY RUSH</p>
+<p>© 2026 جميع الحقوق محفوظة</p>
 </footer>
 
 <script>
-const form = document.getElementById("registerForm");
-const memberList = document.getElementById("memberList");
+let members = [];
 
-form.addEventListener("submit", function(event) {
-    event.preventDefault();
+function registerMember(){
+const personal=document.getElementById('personal').value.trim();
+const game=document.getElementById('game').value.trim();
+const gameid=document.getElementById('gameid').value.trim();
+const level=document.getElementById('level').value;
+const hyper=document.getElementById('hyper').value;
+const goal=document.getElementById('goal').value;
+const characters=document.getElementById('characters').value;
+const support=document.getElementById('support').value;
 
-    const member = {
-        name: document.getElementById("name").value,
-        gameName: document.getElementById("gameName").value,
-        gameId: document.getElementById("gameId").value,
-        level: document.getElementById("level").value,
-        hyper: document.getElementById("hyper").value,
-        goal: document.getElementById("goal").value,
-        characters: document.getElementById("characters").value,
-        support: document.getElementById("support").value
-    };
+if(!personal || !game || !gameid){
+alert('يرجى إدخال الاسم واسم اللعبة والـ ID');
+return;
+}
 
-    const card = document.createElement("div");
-    card.className = "member";
+members.push({personal,game,gameid,level,hyper,goal,characters,support});
 
-    const title = document.createElement("strong");
-    title.textContent = member.gameName;
+const card=document.createElement('div');
+card.className='member';
+const title=document.createElement('h3');
+title.textContent=game;
+const info=document.createElement('p');
+info.textContent='Level: '+level+' | Hyper: '+hyper+' | Support: '+support;
+card.append(title,info);
+document.getElementById('memberCards').appendChild(card);
 
-    const details = document.createElement("p");
-    details.textContent =
-        "ID: " + member.gameId +
-        " | Level: " + member.level +
-        " | Hyper: " + member.hyper +
-        " | الهدف: " + member.goal +
-        " | الشخصيات: " + member.characters +
-        " | Support: " + member.support;
+document.getElementById('total').textContent=5+members.length;
+alert('تم تسجيل طلبك في النموذج التجريبي!');
+}
 
-    card.append(title, details);
-    memberList.appendChild(card);
+function sendMessage(){
+const name=document.getElementById('chatName').value.trim()||'عضو';
+const input=document.getElementById('chatText');
+if(!input.value.trim())return;
 
-    form.reset();
-    alert("تم عرض العضو في النموذج بنجاح");
-});
-
-function sendMessage() {
-    const input = document.getElementById("chatInput");
-    const messages = document.getElementById("messages");
-
-    if(input.value.trim() !== "") {
-        const message = document.createElement("p");
-        message.textContent = "عضو: " + input.value;
-        messages.appendChild(message);
-        input.value = "";
-        messages.scrollTop = messages.scrollHeight;
-    }
+const p=document.createElement('p');
+p.textContent=name+': '+input.value;
+document.getElementById('messages').appendChild(p);
+input.value='';
+document.getElementById('messages').scrollTop=99999;
 }
 </script>
 
